@@ -247,6 +247,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
+| [2614-prime-in-diagonal](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2614-prime-in-diagonal) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -325,6 +326,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2544-alternating-digit-sum](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2544-alternating-digit-sum) |
+| [2614-prime-in-diagonal](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2614-prime-in-diagonal) |
 | [3099-harshad-number](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/3099-harshad-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3663-find-the-least-frequent-digit](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/3663-find-the-least-frequent-digit) |
@@ -394,6 +396,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2022-convert-1d-array-into-2d-array) |
+| [2614-prime-in-diagonal](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2614-prime-in-diagonal) |
 ## String
 |  |
 | ------- |
@@ -616,6 +619,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
+| [2614-prime-in-diagonal](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2614-prime-in-diagonal) |
 ## Euclidean Algorithm
 |  |
 | ------- |
