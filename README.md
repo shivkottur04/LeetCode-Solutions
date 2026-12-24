@@ -11,10 +11,10 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 
 | Difficulty | Solved |
 |------------|:------:|
-| Easy | 170 |
+| Easy | 171 |
 | Medium | 27 |
 | Hard | 2 |
-| **Total** | **199** |
+| **Total** | **200** |
 
 
 ##  Goals
