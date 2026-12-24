@@ -86,6 +86,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2540-minimum-common-value](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -262,6 +263,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [2744-find-maximum-number-of-string-pairs](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -693,4 +695,5 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [0643-maximum-average-subarray-i](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 <!---LeetCode Topics End-->
