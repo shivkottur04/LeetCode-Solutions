@@ -71,6 +71,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [1636-sort-array-by-increasing-frequency](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1748-sum-of-unique-elements](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2032-two-out-of-three](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2032-two-out-of-three) |
@@ -443,6 +444,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1704-determine-if-string-halves-are-alike) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1816-truncate-sentence](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
