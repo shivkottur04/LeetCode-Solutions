@@ -11,8 +11,8 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 
 | Difficulty | Solved |
 |------------|:------:|
-| Easy | 156 |
-| Medium | 26 |
+| Easy | 170 |
+| Medium | 27 |
 | Hard | 2 |
 | **Total** | **184** |
 
