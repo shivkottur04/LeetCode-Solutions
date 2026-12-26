@@ -334,6 +334,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [0268-missing-number](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0342-power-of-four) |
+| [0365-water-and-jug-problem](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0367-valid-perfect-square](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0372-super-pow](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0372-super-pow) |
 | [0509-fibonacci-number](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
@@ -591,6 +592,7 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 | [0144-binary-tree-preorder-traversal](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0365-water-and-jug-problem](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0938-range-sum-of-bst](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -662,11 +664,13 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
 ## Trie
@@ -709,4 +713,16 @@ This repository contains my solutions to LeetCode problems in Python and SQL. I 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/shivkottur04/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
